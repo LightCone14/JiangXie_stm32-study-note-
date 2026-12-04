@@ -1,0 +1,5 @@
+Hrdware:外部硬件
+Buzzer：蜂鸣器
+Lightsensor：光敏传感器
+CountSensor：对照式红外传感器
+Encoder:旋转按纽
