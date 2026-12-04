@@ -1,0 +1,3 @@
+Hrdware:外部硬件
+Buzzer：蜂鸣器
+Lightsensor：光敏传感器
